@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>היומן של נועם</title>
+    <style>
+        /* הגדרות רקע - כדור הארץ נעול מאחור */
+        body { 
+            margin: 0; padding: 0;
+            background: #000 url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80') no-repeat center center fixed;
+            background-size: cover;
+            display: flex; justify-content: center; align-items: flex-start;
+            min-height: 100vh; font-family: sans-serif;
+            overflow-x: hidden; /* מונע גלילה לצדדים */
+        }
+
+        /* הקופסה הלבנה של היומן */
+        .main-card {
+            background: rgba(255, 255, 255, 0.96); /* לבן כמעט אטום */
+            width: 90%; max-width: 420px;
+            margin: 30px auto; padding: 25px;
+            border-radius: 25px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.7);
+            position: relative; z-index: 10; /* מוודא שהיומן תמיד מקדימה */
+            box-sizing: border-box;
+        }
+
+        h2 { text-align: center; color: #0056b3; margin-top: 0; font-size: 24px; margin-bottom: 5px; }
+        .date-display { text-align: center; color: #666; font-size: 14px; margin-bottom: 15px; font-weight: bold; }
+        
+        input, textarea { width: 100%; padding: 12px; margin: 8px 0; border: 1px solid #ccc; border-radius: 12px; box-sizing: border-box; font-size: 16px; background: #fff; }
+        
+        .row { display: flex; gap: 10px; margin-bottom: 15px; margin-top: 10px; }
+        .btn-tool { background: #f0f2f5; border: 1px solid #ddd; padding: 12px; border-radius: 12px; cursor: pointer; flex: 1; font-size: 24px; text-align: center; color: #333; }
+        
+        #emoji-box { display: none; background: #fff; border: 1px solid #ddd; padding: 10px; border-radius: 12px; margin-bottom: 15px; text-align: center; }
+        #emoji-box span { cursor: pointer; font-size: 28px; margin: 6px; display: inline-block; }
+
+        #send-btn { width: 100%; padding: 18px; background: linear-gradient(135deg, #28a745, #1e7e34); color: white; border: none; border-radius: 12px; font-size: 20px; font-weight: bold; cursor: pointer; box-shadow: 0 4px 10px rgba(40, 167, 69, 0.3); -webkit-appearance: none; }
+        
+        .history { margin-top: 30px; border-top: 2px solid #eee; padding-top: 20px; }
+        .post { background: #fff; padding: 18px; margin-bottom: 18px; border-radius: 15px; border-right: 6px solid #0056b3; position: relative; box-shadow: 0 4px 8px rgba(0,0,0,0.05); }
+        .post
